@@ -86,6 +86,8 @@ Thank you for visiting my profile and reading it to the end. Here's a little gif
 
 👉 [**Download the Design Patterns Cheat Sheet (PDF)**](https://github.com/misbahafzal/design-patterns-made-easy/raw/main/design-patterns-cheat-sheet.pdf)
 
+👉 [**Download the 3-mode AI Agent Interview Prep Cheat Sheet (PDF)**](https://github.com/misbahafzal/interview-prep-agent/raw/main/cheatsheet.pdf)
+
 ---
 
 <p align="center"><sub>Systems over hype · Clarity over cleverness</sub></p>
